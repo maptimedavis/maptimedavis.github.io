@@ -37,7 +37,7 @@ description:
 
 	
 	<tr>
-		<td colspan="4">WINTER 2027 will be held in <b>Shields 205!</b><br>Join us there!</td>
+		<td colspan="4">WINTER 2027 will be held in <b>Shields 205!</b>Join us there!</td>
 	</tr>
 	
 	<tr>

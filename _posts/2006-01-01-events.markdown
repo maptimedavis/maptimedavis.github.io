@@ -26,6 +26,7 @@ description:
 		<col style="background-color:lightgray">
 		<col style="background-color:#F4F4F4">
 		<col style="background-color:lightgray">
+		<col style="background-color:#F4F4F4">
 	</colgroup>
 
 	<tr>

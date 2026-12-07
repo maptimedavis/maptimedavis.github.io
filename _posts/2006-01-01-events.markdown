@@ -84,7 +84,7 @@ description:
 	</tr>
 	
 	<tr>
-		<td>2/19/2027</td>
+		<td>2/19/2027<br>5:00-7:00</td>
 		<td>Social @ Froggies</td>
 		<td>Community</td>
 		<td>Froggies/Tommy J's Grill, 726 2nd St, Davis</td>
@@ -132,12 +132,107 @@ description:
 <hr>
 <br>
 
-<p>Workshop descriptions coming soon!</p>
 
-
+<h3>Work Session</h3>
+<p><b>Date: </b>1/15/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>Wouldn’t it be nice to work on your geospatial projects around peers who actually understand what you’re doing? Come work in the same space with other geo people, get feedback, ask questions, answer questions, or just get stuff done.</p>
+<p><b>Speaker: </b>Community</p>
+<p><b>Prerequisites: </b>None</p>
+<p><b>Software Required: </b>Bring what you need</p>
 <br>
 
+
+<h3>Applications of Thermal IR in Aqautic systems</h3>
+<p><b>Date: </b>1/22/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>In this workshop, find out what Thermal Infared Imagery is, as well as how it is collected, processed and applied to aquatic systems.</p>
+<p><b>Speaker: </b>Brenna Hatch</p>
+<p>Brenna Hatch is a master’s student in Civil and Environmental Engineering, specializing in Water Resources. Her research focuses on lake upwelling and thermal dynamics, integrating Slocum glider observations, buoy measurements, and NASA Earth observation remote sensing data</p>
+<p><b>Prerequisites: [Optional] Participants should be familiar with the basics of loading data in QGIS.</b></p>
+<p><b>Software Required: </b>To fully participate in this workshop, learners should download and install QGIS on their laptop before the workshop begins. Download qgis at <a href="https://qgis.org/">qgis.org</a></p>
 <br>
+
+
+<h3>Work Session</h3>
+<p><b>Date: </b>1/29/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>Wouldn’t it be nice to work on your geospatial projects around peers who actually understand what you’re doing? Come work in the same space with other geo people, get feedback, ask questions, answer questions, or just get stuff done.</p>
+<p><b>Speaker: </b>Community</p>
+<p><b>Prerequisites: </b>None</p>
+<p><b>Software Required: </b>Bring what you need</p>
+<br>
+
+
+<h3>ArcGIS Online Intro and Dashboards</h3>
+<p><b>Date: </b>2/5/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>An introductory workshop creating, managing, and sharing interactive web maps through Esri's ArcGIS Online and Web Apps.</p>
+<p><b>Speaker: </b>Hannah Miradi & Naomi Kalman</p>
+<p>Hannah is a Sustainable Environmental Design Undergraduate and works for the UC Davis Library as a Geospatial Intern.</p>
+<p>Naomi Kalman is the GIS Specialist for UC Davis Campus Planning and Sustainability, and also maintains the campus map!</p>
+<p><b>Prerequisites: </b></p>
+<p><b>Software Required: </b>To fully participate in this workshop, learners should ensure they can log into ArcGIS online through their UC Davis email.</p>
+<br>
+
+
+<h3>Work Session</h3>
+<p><b>Date: </b>2/12/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>Wouldn’t it be nice to work on your geospatial projects around peers who actually understand what you’re doing? Come work in the same space with other geo people, get feedback, ask questions, answer questions, or just get stuff done.</p>
+<p><b>Speaker: </b>Community</p>
+<p><b>Prerequisites: </b>None</p>
+<p><b>Software Required: </b>Bring what you need</p>
+<br>
+
+
+<h3>Maps in R</h3>
+<p><b>Date: </b>2/19/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>In this workshop, participants will learn how to use several options for composing maps in R.</p>
+<p><b>Speaker: </b>Holden Tal</p>
+<p>Holden is a Master's student in the Geography Graduate Group</p>
+<p><b>Prerequisites: </b>For the best experience, we recommend learners have the following skills before taking this workshop: an introductory understanding of programming in R (for example, you are familiar with how to load libraries, load common data formats like a CSV, and are comfortable running basic commands)</p>
+<p><b>Software Required: </b>To fully participate in this workshop, learners should download and install R and RStudio on their laptop before the workshop begins.</p>
+<br>
+
+
+<h3>Social</h3>
+<p><b>Date: </b>2/19/2027 5:00-7:00</p>
+<p><b>Location: </b>Froggies/Tommy J's Grill, 726 2nd St, Davis</p>
+<p><b>Description: </b>Join members of the maptimeDavis community for a relaxed social at Froggy's in downtown Davis!</p>
+<p><b>Why: </b>Connect with the mapping community in Davis!</p>
+<br>
+
+
+<h3>Work Session</h3>
+<p><b>Date: </b>2/26/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>Wouldn’t it be nice to work on your geospatial projects around peers who actually understand what you’re doing? Come work in the same space with other geo people, get feedback, ask questions, answer questions, or just get stuff done.</p>
+<p><b>Speaker: </b>Community</p>
+<p><b>Prerequisites: </b>None</p>
+<p><b>Software Required: </b>Bring what you need</p>
+<br>
+
+
+<h3>Hand Drawn Maps</h3>
+<p><b>Date: </b>3/5/2027</p>
+<p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
+<p><b>Description: </b>In this workshop, we’ll explore drawing maps by hand rather than using digital tools. This skill is useful for helping you as a designer deeply understand an area, but it is also a method of self-expression. The fact that it can be fun should also not be minimized.</p>
+<p><b>Speaker: </b>Michel Tobias</p>
+<p>Michele Tobias is a geospatial data scientist with a background in geospatial methods for ecology. Michele earned her PhD from UC Davis in Geography where she studied California’s sandy beach ecosystem with traditional phytosociological methods and innovative remote sensing tools and was a postdoc at the UC Davis Information Center for the Environment. In her current position as a geospatial data scientist at UC Davis DataLab, she applies geospatial tools to new avenues of research across disciplines.</p>
+<p><b>Prerequisites: </b>Participants need no previous experience to participate</p>
+<p><b>Software Required: </b></p>
+<p>The following materials are recommended to fully participate in this workshop:</p>
+<p>Paper (at least 2 sheets)</p>
+<p>Pencils</p>
+<p>A sharpener if you’re using a wood pencil</p>
+<p>Eraser (bigger than the one that comes on the back of your pencil)</p>
+<p>Pens</p>
+<p>Colored pencils, marker, or crayons (optional)</p>
+<p>A device with internet access to look up reference materials</p>
+<br>
+
 
 
 

@@ -59,6 +59,7 @@ description:
 		<td>Work Session</td>
 		<td>Community</td>
 		<td>Room 205 Shields Library</td>
+	</tr>
 	
 	<tr>
 		<td>2/5/2027</td>
@@ -72,6 +73,7 @@ description:
 		<td>Work Session</td>
 		<td>Community</td>
 		<td>Room 205 Shields Library</td>
+	</tr>
 	
 	<tr>
 		<td>2/19/2027</td>
@@ -80,7 +82,7 @@ description:
 		<td>Room 205 Shields Library</td>
 	</tr>
 	
-		<tr>
+	<tr>
 		<td>2/19/2027</td>
 		<td>Social @ Froggies</td>
 		<td>Community</td>
@@ -92,6 +94,7 @@ description:
 		<td>Work Session</td>
 		<td>Community</td>
 		<td>Room 205 Shields Library</td>
+	</tr>
 	
 	<tr>
 		<td>3/5/2027</td>
@@ -100,10 +103,6 @@ description:
 		<td>Room 205 Shields Library</td>
 	</tr>
 	
-		
-	
-
-
 </table>
 
 <!--

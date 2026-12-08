@@ -80,7 +80,7 @@ description:
 		<td>2/19/2027</td>
 		<td>Maps in R</td>
 		<td>Holden Tal</td>
-		<td>Room 205 Shields Library<br><a href="https://ucdavisdatalab.github.io/workshop_maps_in_R/">Workshop Materials</a.</td>
+		<td>Room 205 Shields Library<br><a href="https://ucdavisdatalab.github.io/workshop_maps_in_R/">Workshop Materials</a></td>
 	</tr>
 	
 	<tr>

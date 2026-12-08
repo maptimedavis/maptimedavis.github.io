@@ -101,7 +101,7 @@ description:
 		<td>3/5/2027</td>
 		<td>Hand Drawn Maps</td>
 		<td>Michele Tobias</td>
-		<td>Room 205 Shields Library<br><a href="https://ucdavisdatalab.github.io/workshop_hand_drawn_maps/">Workshop Materials</a.</td></td>
+		<td>Room 205 Shields Library<br><a href="https://ucdavisdatalab.github.io/workshop_hand_drawn_maps/">Workshop Materials</a></td>
 	</tr>
 	
 </table>

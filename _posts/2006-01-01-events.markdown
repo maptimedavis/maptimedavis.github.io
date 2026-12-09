@@ -215,7 +215,7 @@ description:
 <p><b>Date: </b>3/5/2027</p>
 <p><b>Location: </b>Shields 205 (Library Instruction Room)</p>
 <p><b>Description: </b>In this workshop, we’ll explore drawing maps by hand rather than using digital tools. This skill is useful for helping you as a designer deeply understand an area, but it is also a method of self-expression. The fact that it can be fun should also not be minimized.</p>
-<p><b>Speaker: </b>Michel Tobias</p>
+<p><b>Speaker: </b>Michele Tobias</p>
 <p>Michele Tobias is a geospatial data scientist with a background in geospatial methods for ecology. Michele earned her PhD from UC Davis in Geography where she studied California’s sandy beach ecosystem with traditional phytosociological methods and innovative remote sensing tools and was a postdoc at the UC Davis Information Center for the Environment. In her current position as a geospatial data scientist at UC Davis DataLab, she applies geospatial tools to new avenues of research across disciplines.</p>
 <p><b>Prerequisites: </b>No previous experience is needed to participate. People who are bad at drawing are especially encouraged to attend.</p>
 <p><b>Software Required: </b></p>

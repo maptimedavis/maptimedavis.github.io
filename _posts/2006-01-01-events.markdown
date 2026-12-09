@@ -218,7 +218,7 @@ description:
 <p><b>Speaker: </b>Michele Tobias</p>
 <p>Michele Tobias is a geospatial data scientist with a background in geospatial methods for ecology. Michele earned her PhD from UC Davis in Geography where she studied California’s sandy beach ecosystem with traditional phytosociological methods and innovative remote sensing tools and was a postdoc at the UC Davis Information Center for the Environment. In her current position as a geospatial data scientist at UC Davis DataLab, she applies geospatial tools to new avenues of research across disciplines.</p>
 <p><b>Prerequisites: </b>No previous experience is needed to participate. People who are bad at drawing are especially encouraged to attend.</p>
-<p><b>Software Required: </b></p>
+<p><b>Materials Required: </b></p>
 <p>The following materials are recommended to fully participate in this workshop:</p>
 <p>Paper (at least 2 sheets)</p>
 <p>Pencils</p>

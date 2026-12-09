@@ -94,7 +94,7 @@ description:
 		<td>2/26/2027</td>
 		<td>Work Session</td>
 		<td>Community</td>
-		<td>Room 205 Shields Library</td>
+		<td>Map Room<br>Room 93 Shields Library<br>lower level/basement</td>
 	</tr>
 	
 	<tr>
